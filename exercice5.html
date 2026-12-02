@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let semaine = new Array("lun","mar","mer","jeu","ven","sam","ddi");
+        semaine.pop();
+        for(let i=0;i<semaine.length;i++)
+        {
+            document.write(semaine[i]+'</br>');
+        }
+        semaine.push("dim");
+        semaine[1]="mar";
+        document.write("la taille du tableau est : "+semaine.length + "<br/>");
+        document.write("la troisieme element du tableau est : "+semaine[2] );
+
+
+    </script>
+</body>
+</html>

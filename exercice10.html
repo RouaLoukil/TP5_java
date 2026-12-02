@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+  let ch = prompt("Entrer une chaine en minuscules :");
+  let counts = {};
+
+  for (let i = 0; i < ch.length - 1; i++) {
+    let b1 = ch[i];
+    let b2 = ch[i + 1];
+    if (b1 !== b2) {
+      let bi = b1 + b2;
+      counts[bi] = (counts[bi] || 0) + 1;
+    }
+  }
+
+  for (let bi in counts) {
+    document.write("Le nombre d'occurrences de " + bi + " est " + counts[bi] + "<br>");
+  }
+</script>
+</body>
+</html>

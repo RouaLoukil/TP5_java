@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let date = new Date();
+
+    let jj = date.getDate();
+    let mm = date.getMonth() + 1;
+    let yy = date.getFullYear();
+
+    let h= date.getHours();
+    let m = date.getMinutes();
+    let s = date.getSeconds();
+    jj = String(jj).padStart(2, "0");
+    mm = String(mm).padStart(2, "0");
+    h = String(h).padStart(2, "0");
+    m = String(m).padStart(2, "0");
+    s = String(s).padStart(2, "0");
+    document.write("Date : " + jj + "/" + mm + "/" + yy + "<br>");
+    document.write("Heure : " + h + ":" + m + ":" + s);
+
+
+    </script>
+</body>
+</html>

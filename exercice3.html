@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercice3</title>
+</head>
+<body>
+<script>
+  let v1 = Math.floor(Math.random() * 11);
+  let gagne = false;
+
+  for (let essai = 1; essai <= 6; essai++) {
+    let v2 = Number(prompt("Essai " + essai + "/6 - Nombre entre 0 et 10 :"));
+    if (v2 === v1) {
+      document.write("gagnant !!!");
+      gagne = true;
+      break;
+    } else if (v2 > v1) {
+      alert("trop grand");
+    } else {
+      alert("trop petit");
+    }
+  }
+
+  if (!gagne) {
+    document.write("Perdu ! Le nombre etait : " + v1);
+  }
+</script>
+    
+</body>
+</html>

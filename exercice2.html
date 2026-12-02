@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+  let mot = prompt("Entrer une chaine :");
+  let inv = mot.split("").reverse().join("");
+  let test = Math.round(0);
+
+  if (mot.toLowerCase() === inv.toLowerCase()) {
+    document.write(mot + " est un palindrome");
+  } else {
+    document.write(mot + " n'est pas un palindrome");
+  }
+   </script>
+</body>
+</html>
